@@ -1,0 +1,45 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+/staticfiles/
+
+# Databases and dumps
+*.sql
+*.sqlite3
+*.sqlite
+*.db
+
+# Raw downloads from OpenStreetMap and the Census Bureau (rebuilt on demand)
+data/cache/
+
+# Personal submission notes, kept locally and not part of the delivered code
+docs/FINAL_REPORT.md
+docs/LOOM_SCRIPT.md
+docs/SUBMISSION_CHECKLIST.md
+
+# Temporary files, logs, editors and operating system
+*.log
+*.tmp
+*.bak
+*.swp
+node_modules/
+.claude/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,399 @@
+{
+  "generated_at": "2026-12-14T11:48:13+00:00",
+  "stations_processed": 6626,
+  "resolved": 6588,
+  "unresolved": 38,
+  "invalid_coordinates": 0,
+  "by_precision": {
+    "city": 6268,
+    "exit": 153,
+    "street": 167
+  },
+  "by_source": {
+    "US Census Gazetteer": 6074,
+    "OpenStreetMap": 153,
+    "OpenStreetMap Nominatim": 194,
+    "US Census Geocoder": 167
+  },
+  "unresolved_stations": [
+    {
+      "opis_id": 203,
+      "name": "PILOT TRAVEL CENTER #31",
+      "address": "I-80/94, EXIT 2",
+      "city": "Highland",
+      "state": "IN",
+      "reason": "2 towns in IN share this name"
+    },
+    {
+      "opis_id": 1342,
+      "name": "Delta",
+      "address": "I-80, EXIT 47B",
+      "city": "Fairfield",
+      "state": "NJ",
+      "reason": "2 towns in NJ share this name"
+    },
+    {
+      "opis_id": 2002,
+      "name": "KWIK TRIP #222",
+      "address": "US-53/US-2",
+      "city": "Superior",
+      "state": "WI",
+      "reason": "2 towns in WI share this name"
+    },
+    {
+      "opis_id": 5079,
+      "name": "FASTLANE TAYLOR 63",
+      "address": "US-61 & SR-6",
+      "city": "Taylor",
+      "state": "MO",
+      "reason": "4 towns in MO share this name"
+    },
+    {
+      "opis_id": 6315,
+      "name": "AYERCO #25",
+      "address": "US-24",
+      "city": "Taylor",
+      "state": "MO",
+      "reason": "4 towns in MO share this name"
+    },
+    {
+      "opis_id": 6760,
+      "name": "BETTY BEAVERS TRUCKSTOP",
+      "address": "I-87, EXIT 32",
+      "city": "Lewis",
+      "state": "NY",
+      "reason": "2 towns in NY share this name"
+    },
+    {
+      "opis_id": 52598,
+      "name": "7-ELEVEN #40283",
+      "address": "I-76, EXIT 19/247",
+      "city": "Middletown",
+      "state": "PA",
+      "reason": "2 towns in PA share this name"
+    },
+    {
+      "opis_id": 52602,
+      "name": "7-ELEVEN #40277",
+      "address": "I-76, EXIT 16/226",
+      "city": "Newburg",
+      "state": "PA",
+      "reason": "3 towns in PA share this name"
+    },
+    {
+      "opis_id": 52649,
+      "name": "FLYING J TRAVEL PLAZA #623",
+      "address": "I-10, EXIT 192 & US-90",
+      "city": "Midway",
+      "state": "FL",
+      "reason": "3 towns in FL share this name"
+    },
+    {
+      "opis_id": 60601,
+      "name": "HOLIDAY STATIONSTORE #2746229",
+      "address": "US-53/US-2",
+      "city": "Superior",
+      "state": "WI",
+      "reason": "2 towns in WI share this name"
+    },
+    {
+      "opis_id": 62008,
+      "name": "LOVES TRAVEL STOP #366",
+      "address": "I-81, EXIT 90",
+      "city": "Jonestown",
+      "state": "PA",
+      "reason": "2 towns in PA share this name"
+    },
+    {
+      "opis_id": 63978,
+      "name": "Gallops",
+      "address": "I-80, EXIT 107",
+      "city": "Middlebury",
+      "state": "IN",
+      "reason": "2 towns in IN share this name"
+    },
+    {
+      "opis_id": 64595,
+      "name": "PILOT TRAVEL CENTERS #425",
+      "address": "I-10, EXIT 192",
+      "city": "Midway",
+      "state": "FL",
+      "reason": "3 towns in FL share this name"
+    },
+    {
+      "opis_id": 65086,
+      "name": "FRED MOORE BP",
+      "address": "I-94, EXIT 257",
+      "city": "Casco",
+      "state": "MI",
+      "reason": "2 towns in MI share this name"
+    },
+    {
+      "opis_id": 65533,
+      "name": "LIBERTY EXXON",
+      "address": "US-15 & SR-414",
+      "city": "Liberty",
+      "state": "PA",
+      "reason": "2 towns in PA share this name"
+    },
+    {
+      "opis_id": 66332,
+      "name": "PWI #172",
+      "address": "I-45, EXIT 258",
+      "city": "Palmer",
+      "state": "TX",
+      "reason": "2 towns in TX share this name"
+    },
+    {
+      "opis_id": 66601,
+      "name": "LOVES TRAVEL STOP #323",
+      "address": "I-69, EXIT 264 & SR-18",
+      "city": "Marion",
+      "state": "IN",
+      "reason": "2 towns in IN share this name"
+    },
+    {
+      "opis_id": 66615,
+      "name": "KWIK TRIP #396",
+      "address": "I-94, EXIT 295",
+      "city": "Waukesha",
+      "state": "WI",
+      "reason": "2 towns in WI share this name"
+    },
+    {
+      "opis_id": 67364,
+      "name": "KWIK TRIP #373",
+      "address": "I-94, EXIT 295",
+      "city": "Waukesha",
+      "state": "WI",
+      "reason": "2 towns in WI share this name"
+    },
+    {
+      "opis_id": 68157,
+      "name": "RAJS MINI MART",
+      "address": "US-1/SR-29",
+      "city": "Morrisville",
+      "state": "PA",
+      "reason": "2 towns in PA share this name"
+    },
+    {
+      "opis_id": 69235,
+      "name": "KWIK TRIP #203",
+      "address": "US-2 & SR-35",
+      "city": "Superior",
+      "state": "WI",
+      "reason": "2 towns in WI share this name"
+    },
+    {
+      "opis_id": 69236,
+      "name": "KWIK TRIP #225",
+      "address": "SR-54/SR-55",
+      "city": "Seymour",
+      "state": "WI",
+      "reason": "2 towns in WI share this name"
+    },
+    {
+      "opis_id": 69308,
+      "name": "LOVES TRAVEL STOP #535",
+      "address": "SR-283",
+      "city": "Middletown",
+      "state": "PA",
+      "reason": "2 towns in PA share this name"
+    },
+    {
+      "opis_id": 69345,
+      "name": "RUTTERS #20",
+      "address": "I-76, EXIT 247 & I-283, EXIT 1A",
+      "city": "Middletown",
+      "state": "PA",
+      "reason": "2 towns in PA share this name"
+    },
+    {
+      "opis_id": 69588,
+      "name": "FUEL CITY",
+      "address": "I-30, EXIT 52B & US-80",
+      "city": "Mesquite",
+      "state": "TX",
+      "reason": "2 towns in TX share this name"
+    },
+    {
+      "opis_id": 69636,
+      "name": "PETRO WILMINGTON",
+      "address": "I-55, EXIT 240",
+      "city": "Wilmington",
+      "state": "IL",
+      "reason": "2 towns in IL share this name"
+    },
+    {
+      "opis_id": 69804,
+      "name": "KWIK TRIP #184",
+      "address": "I-94, EXIT 293",
+      "city": "Pewaukee",
+      "state": "WI",
+      "reason": "2 towns in WI share this name"
+    },
+    {
+      "opis_id": 69819,
+      "name": "FLYING J #1086",
+      "address": "SR-18 & SR-5",
+      "city": "Marion",
+      "state": "IN",
+      "reason": "2 towns in IN share this name"
+    },
+    {
+      "opis_id": 69934,
+      "name": "KWIK TRIP #135",
+      "address": "SR-35 N",
+      "city": "Superior",
+      "state": "WI",
+      "reason": "2 towns in WI share this name"
+    },
+    {
+      "opis_id": 70453,
+      "name": "MARIETTA PETROLEUM",
+      "address": "I-35, EXIT 15 & SR-32",
+      "city": "Marietta",
+      "state": "OK",
+      "reason": "2 towns in OK share this name"
+    },
+    {
+      "opis_id": 70592,
+      "name": "LOVES TRAVEL STOP #751",
+      "address": "I-20, EXIT 87",
+      "city": "Elgin",
+      "state": "SC",
+      "reason": "2 towns in SC share this name"
+    },
+    {
+      "opis_id": 70741,
+      "name": "CASEYS #3590",
+      "address": "US-27",
+      "city": "Geneva",
+      "state": "IN",
+      "reason": "2 towns in IN share this name"
+    },
+    {
+      "opis_id": 71646,
+      "name": "SPEEDWAY #6542",
+      "address": "I-10, Exit 192",
+      "city": "Midway",
+      "state": "FL",
+      "reason": "3 towns in FL share this name"
+    },
+    {
+      "opis_id": 72122,
+      "name": "KWIK TRIP #1115",
+      "address": "US-63 & US-8",
+      "city": "Turtle Lake",
+      "state": "WI",
+      "reason": "2 towns in WI share this name"
+    },
+    {
+      "opis_id": 72146,
+      "name": "HUTTER'S",
+      "address": "SR-72",
+      "city": "Jonestown",
+      "state": "PA",
+      "reason": "2 towns in PA share this name"
+    },
+    {
+      "opis_id": 72268,
+      "name": "SHORT STOP",
+      "address": "US-67/283",
+      "city": "Santa Anna",
+      "state": "TX",
+      "reason": "2 towns in TX share this name"
+    },
+    {
+      "opis_id": 72966,
+      "name": "MCCLURE STORE #15",
+      "address": "SR-9",
+      "city": "Marion",
+      "state": "IN",
+      "reason": "2 towns in IN share this name"
+    },
+    {
+      "opis_id": 73090,
+      "name": "Quiktrip #1148",
+      "address": "I-26 EXIT 53",
+      "city": "Flat Rock",
+      "state": "NC",
+      "reason": "2 towns in NC share this name"
+    }
+  ],
+  "pending": 0,
+  "last_online_run": {
+    "stations_processed": 6626,
+    "resolved": 6588,
+    "unresolved": 38,
+    "invalid_coordinates": 0,
+    "by_precision": {
+      "city": 6268,
+      "exit": 153,
+      "street": 167
+    },
+    "by_source": {
+      "US Census Gazetteer": 6074,
+      "OpenStreetMap": 153,
+      "OpenStreetMap Nominatim": 194,
+      "US Census Geocoder": 167
+    },
+    "exit_addresses": 3717,
+    "exit_fallback_reasons": {
+      "exit is not near the named town": 4,
+      "exit not found in OpenStreetMap": 10,
+      "exit data unavailable": 3550
+    },
+    "census_addresses_sent": 1391,
+    "census_matches_accepted": 167,
+    "states_without_exit_data": [
+      "AZ",
+      "CA",
+      "CO",
+      "CT",
+      "DE",
+      "FL",
+      "GA",
+      "IA",
+      "ID",
+      "IL",
+      "IN",
+      "KS",
+      "KY",
+      "LA",
+      "MA",
+      "MD",
+      "ME",
+      "MI",
+      "MN",
+      "MO",
+      "MS",
+      "MT",
+      "NC",
+      "ND",
+      "NE",
+      "NH",
+      "NJ",
+      "NM",
+      "NV",
+      "NY",
+      "OH",
+      "OK",
+      "OR",
+      "PA",
+      "RI",
+      "SC",
+      "SD",
+      "TN",
+      "TX",
+      "UT",
+      "VA",
+      "VT",
+      "WA",
+      "WI",
+      "WV",
+      "WY"
+    ],
+    "nominatim_calls": 132
+  }
+}

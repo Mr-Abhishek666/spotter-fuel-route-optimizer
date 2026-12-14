@@ -1,0 +1,30 @@
+{
+  "generated_at": "2026-12-14T11:36:30+00:00",
+  "source_file": "fuel-prices-for-be-assessment.csv",
+  "total_source_records": 8151,
+  "valid_us_records": 7531,
+  "excluded_non_us_records": 620,
+  "unknown_state_records": 0,
+  "invalid_price_records": 0,
+  "invalid_other_records": 0,
+  "exact_duplicate_rows": 26,
+  "duplicate_records": 905,
+  "stations_with_multiple_prices": 487,
+  "unique_us_stations": 6626,
+  "stations_created": 0,
+  "stations_updated": 0,
+  "stations_unchanged": 6626,
+  "stations_not_in_file": 0,
+  "excluded_by_state": {
+    "AB": 180,
+    "BC": 121,
+    "MB": 42,
+    "NB": 4,
+    "NS": 6,
+    "ON": 217,
+    "QC": 6,
+    "SK": 36,
+    "YT": 8
+  },
+  "rejected_rows": []
+}
